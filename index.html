@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty & Nails Eva Oppenhäuser — Professionelle Nails & Kosmetik in Bochum</title>
+<meta name="description" content="Beauty & Nails Eva — Professionelle Nageldesign, Kosmetik & Maniküre in Bochum-Huttrop. 16+ Jahre Erfahrung, medizinische Hygiene, persönliche Betreuung. Jetzt Termin vereinbaren!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Beauty & Nails Eva Oppenhäuser",
+  "image": "",
+  "url": "",
+  "telephone": "+491797584027",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jung-Stilling-Straße 63",
+    "addressLocality": "Bochum",
+    "postalCode": "44867",
+    "addressCountry": "DE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 51.4818,
+    "longitude": 7.2162
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "18:30"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "20"
+  },
+  "priceRange": "$$",
+  "sameAs": [
+    "https://www.facebook.com/NageldesignKosmetik"
+  ]
+}
+</script>
+
+<style>
+/* ===== RESET & BASE ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --rose:#f5c6d0;
+  --rose-light:#fce4ec;
+  --cream:#fdf6f0;
+  --gold:#c9a84c;
+  --gold-light:#d4b76a;
+  --dark:#2c2c2c;
+  --dark-soft:#555;
+  --white:#fff;
+  --shadow:0 4px 20px rgba(0,0,0,.08);
+  --radius:12px;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Lato',sans-serif;color:var(--dark);background:var(--cream);line-height:1.7;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:700;line-height:1.3}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* ===== NAV ===== */
+nav{position:fixed;top:0;left:0;width:100%;background:rgba(253,246,240,.95);backdrop-filter:blur(10px);z-index:1000;border-bottom:1px solid rgba(201,168,76,.15);transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.1)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto;padding:12px 20px}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--dark)}
+.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{font-size:.88rem;font-weight:400;letter-spacing:.3px;color:var(--dark-soft);transition:color .3s}
+.nav-links a:hover{color:var(--gold)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.nav-toggle span{display:block;width:24px;height:2px;background:var(--dark);border-radius:2px;transition:all .3s}
+
+@media(max-width:768px){
+  .nav-links{display:none;position:absolute;top:100%;left:0;width:100%;flex-direction:column;background:var(--cream);padding:20px;gap:16px;border-bottom:1px solid rgba(201,168,76,.15)}
+  .nav-links.open{display:flex}
+  .nav-toggle{display:flex}
+}
+
+/* ===== HERO ===== */
+.hero{padding:140px 20px 80px;text-align:center;background:linear-gradient(160deg,var(--cream) 0%,var(--rose-light) 50%,var(--cream) 100%);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-50%;right:-20%;width:500px;height:500px;background:radial-gradient(circle,rgba(245,198,208,.3),transparent 70%);border-radius:50%}
+.hero::after{content:'';position:absolute;bottom:-30%;left:-10%;width:400px;height:400px;background:radial-gradient(circle,rgba(201,168,76,.1),transparent 70%);border-radius:50%}
+.hero-content{position:relative;z-index:1;max-width:700px;margin:0 auto}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--white);padding:8px 20px;border-radius:50px;font-size:.9rem;font-weight:700;color:var(--gold);box-shadow:var(--shadow);margin-bottom:28px}
+.hero-badge .stars{color:#f4b740;letter-spacing:2px}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:16px;color:var(--dark)}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{font-size:1.1rem;color:var(--dark-soft);margin-bottom:36px;max-width:540px;margin-left:auto;margin-right:auto}
+.hero-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:50px;font-size:.95rem;font-weight:700;letter-spacing:.3px;transition:all .3s;border:none;cursor:pointer}
+.btn-primary{background:var(--gold);color:var(--white);box-shadow:0 4px 15px rgba(201,168,76,.35)}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 6px 25px rgba(201,168,76,.45)}
+.btn-outline{background:transparent;color:var(--gold);border:2px solid var(--gold)}
+.btn-outline:hover{background:var(--gold);color:var(--white)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+
+/* ===== SECTIONS ===== */
+section{padding:80px 20px}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title h2{font-size:clamp(1.6rem,3.5vw,2.4rem);margin-bottom:10px}
+.section-title p{color:var(--dark-soft);font-size:1rem;max-width:500px;margin:0 auto}
+.section-title .line{display:block;width:60px;height:3px;background:var(--gold);margin:14px auto 0;border-radius:2px}
+
+/* ===== SERVICES ===== */
+.services{background:var(--white)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.service-card{background:var(--cream);border-radius:var(--radius);padding:36px 28px;text-align:center;transition:all .3s;border:1px solid transparent}
+.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--rose)}
+.service-icon{font-size:2.4rem;margin-bottom:16px}
+.service-card h3{font-size:1.15rem;margin-bottom:8px}
+.service-card p{font-size:.9rem;color:var(--dark-soft);line-height:1.6}
+
+/* ===== WHY EVA ===== */
+.why{background:var(--cream)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.why-card{background:var(--white);border-radius:var(--radius);padding:36px 28px;text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.why-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--rose),var(--gold))}
+.why-icon{font-size:2.2rem;margin-bottom:14px}
+.why-card h3{font-size:1.1rem;margin-bottom:8px}
+.why-card p{font-size:.9rem;color:var(--dark-soft);line-height:1.6}
+
+/* ===== REVIEWS ===== */
+.reviews{background:var(--white)}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.review-card{background:var(--cream);border-radius:var(--radius);padding:28px;position:relative}
+.review-card::before{content:'\201C';font-family:'Playfair Display',serif;font-size:4rem;color:var(--rose);position:absolute;top:8px;left:20px;line-height:1}
+.review-text{font-size:.92rem;color:var(--dark-soft);line-height:1.7;margin-bottom:16px;padding-top:30px;font-style:italic}
+.review-author{display:flex;align-items:center;gap:10px}
+.review-avatar{width:40px;height:40px;border-radius:50%;background:var(--rose);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--white);font-size:.9rem}
+.review-name{font-size:.85rem;font-weight:700}
+.review-stars{color:#f4b740;font-size:.8rem;letter-spacing:1px}
+
+/* ===== ABOUT ===== */
+.about{background:linear-gradient(160deg,var(--cream),var(--rose-light))}
+.about-content{max-width:700px;margin:0 auto;text-align:center}
+.about-content h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:20px}
+.about-content .gold-line{display:block;width:60px;height:3px;background:var(--gold);margin:0 auto 24px;border-radius:2px}
+.about-content p{font-size:1rem;color:var(--dark-soft);line-height:1.8;margin-bottom:16px}
+.about-content strong{color:var(--dark)}
+
+/* ===== PRICES ===== */
+.prices{background:var(--white)}
+.price-box{max-width:600px;margin:0 auto;background:var(--cream);border-radius:var(--radius);padding:44px 32px;text-align:center;box-shadow:var(--shadow)}
+.price-box h3{font-size:1.3rem;margin-bottom:12px}
+.price-box p{color:var(--dark-soft);margin-bottom:28px;font-size:.95rem}
+.price-box .btn{font-size:1rem}
+
+/* ===== BOOKING ===== */
+.booking{background:var(--cream)}
+.booking-box{max-width:600px;margin:0 auto;background:var(--white);border-radius:var(--radius);padding:44px 32px;text-align:center;box-shadow:var(--shadow);border:2px dashed var(--rose)}
+.booking-box h3{font-size:1.3rem;margin-bottom:12px}
+.booking-box p{color:var(--dark-soft);margin-bottom:8px;font-size:.95rem}
+.booking-box .coming{display:inline-block;margin:16px 0 20px;padding:6px 18px;background:var(--rose-light);color:var(--gold);border-radius:50px;font-size:.85rem;font-weight:700}
+.booking-box .btn{font-size:1rem}
+
+/* ===== CONTACT ===== */
+.contact{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+@media(max-width:768px){.contact-grid{grid-template-columns:1fr}}
+.contact-info{display:flex;flex-direction:column;gap:20px}
+.contact-item{display:flex;align-items:flex-start;gap:14px}
+.contact-icon{width:44px;height:44px;background:var(--rose-light);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1.2rem}
+.contact-item h4{font-size:.95rem;margin-bottom:2px}
+.contact-item p{font-size:.88rem;color:var(--dark-soft)}
+.contact-item a{color:var(--gold);font-weight:700}
+.hours-table{width:100%;margin-top:4px}
+.hours-table td{font-size:.88rem;padding:3px 0;color:var(--dark-soft)}
+.hours-table td:first-child{font-weight:700;color:var(--dark);padding-right:16px}
+.map-wrap{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.map-wrap iframe{width:100%;height:350px;border:0}
+
+/* ===== FOOTER ===== */
+footer{background:var(--dark);color:rgba(255,255,255,.7);text-align:center;padding:32px 20px;font-size:.85rem}
+footer a{color:var(--gold)}
+
+/* ===== WHATSAPP FLOAT ===== */
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:999;width:60px;height:60px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 15px rgba(37,211,102,.4);transition:transform .3s;animation:waPulse 2s infinite}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@keyframes waPulse{0%,100%{box-shadow:0 4px 15px rgba(37,211,102,.4)}50%{box-shadow:0 4px 30px rgba(37,211,102,.6)}}
+
+/* ===== ANIMATIONS ===== */
+.fade-in{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">Beauty & Nails <span>Eva</span></a>
+    <button class="nav-toggle" aria-label="Menü" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#leistungen" onclick="closeNav()">Leistungen</a></li>
+      <li><a href="#warum" onclick="closeNav()">Warum Eva</a></li>
+      <li><a href="#bewertungen" onclick="closeNav()">Bewertungen</a></li>
+      <li><a href="#ueber" onclick="closeNav()">Über mich</a></li>
+      <li><a href="#preise" onclick="closeNav()">Preise</a></li>
+      <li><a href="#kontakt" onclick="closeNav()">Kontakt</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-content fade-in">
+    <div class="hero-badge">
+      <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+      4.9 / 5 &mdash; 20 Google-Bewertungen
+    </div>
+    <h1>Professionelle <em>Nails & Kosmetik</em> in Bochum</h1>
+    <p>Seit &uuml;ber 16 Jahren verbinde ich handwerkliche Perfektion mit medizinischer Hygiene &mdash; f&uuml;r Ergebnisse, die Sie sp&uuml;ren und sehen.</p>
+    <div class="hero-ctas">
+      <a href="https://wa.me/491797584027?text=Hallo%20Eva%2C%20ich%20m%C3%B6chte%20gerne%20einen%20Termin%20vereinbaren." class="btn btn-primary" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Termin per WhatsApp
+      </a>
+      <a href="tel:+491797584027" class="btn btn-outline">
+        <svg viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg>
+        Anrufen
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section class="services" id="leistungen">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Unsere Leistungen</h2>
+      <p>Qualit&auml;t, die man sieht &mdash; mit deutschen Markenprodukten und medizinischer Hygiene.</p>
+      <span class="line"></span>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-icon">&#128133;</div>
+        <h3>Geln&auml;gel</h3>
+        <p>Professionelles Nageldesign mit Gel &mdash; von nat&uuml;rlich elegant bis kreativ individuell. Deutsche Markenprodukte f&uuml;r langanhaltende Ergebnisse.</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">&#10024;</div>
+        <h3>Shellac Manik&uuml;re</h3>
+        <p>Bis zu 3&nbsp;Wochen perfekter Glanz ohne Absplittern. Schonende Shellac-Technik f&uuml;r gepflegte N&auml;gel im Alltag.</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">&#128588;</div>
+        <h3>Manik&uuml;re</h3>
+        <p>Klassische und apparative Manik&uuml;re f&uuml;r samtweiche H&auml;nde und perfekt geformte N&auml;gel. Entspannung pur.</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">&#129526;</div>
+        <h3>Pedik&uuml;re</h3>
+        <p>Medizinische und kosmetische Fu&szlig;pflege f&uuml;r gesunde, gepflegte F&uuml;&szlig;e &mdash; auch bei empfindlicher Haut.</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">&#128142;</div>
+        <h3>Gesichtsbehandlung</h3>
+        <p>Individuelle Kosmetikbehandlungen f&uuml;r ein strahlendes Hautbild. Reinigung, Peeling, Pflege &mdash; abgestimmt auf Ihren Hauttyp.</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">&#127800;</div>
+        <h3>Haarentfernung</h3>
+        <p>Sanfte und gr&uuml;ndliche Enthaarung &mdash; Bikinizone, Beine, Gesicht und mehr. F&uuml;r ein seidig glattes Hautgef&uuml;hl.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WARUM EVA -->
+<section class="why" id="warum">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Warum Beauty & Nails Eva?</h2>
+      <p>Was uns von anderen unterscheidet.</p>
+      <span class="line"></span>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-in">
+        <div class="why-icon">&#127942;</div>
+        <h3>&Uuml;ber 16 Jahre Erfahrung</h3>
+        <p>Seit 2008 vertrauen Kundinnen in Bochum auf Evas Handwerk. Tausende zufriedene Kundinnen, perfektionierte Techniken und ein geschultes Auge f&uuml;r Details.</p>
+      </div>
+      <div class="why-card fade-in">
+        <div class="why-icon">&#129657;</div>
+        <h3>Medizinische Hygiene</h3>
+        <p>Autoklav-Sterilisation auf Klinik-Niveau, UV-C-Luftreinigung und Nova&nbsp;Flair&reg; Profi-Absaugung. Einwegfeilen f&uuml;r jede Kundin &mdash; Ihr Schutz ist unsere Priorit&auml;t.</p>
+      </div>
+      <div class="why-card fade-in">
+        <div class="why-icon">&#128149;</div>
+        <h3>Pers&ouml;nliche Betreuung</h3>
+        <p>Kein Flie&szlig;bandgef&uuml;hl &mdash; Eva nimmt sich Zeit f&uuml;r jede Kundin. Individuelle Beratung und W&uuml;nsche stehen immer im Mittelpunkt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEWERTUNGEN -->
+<section class="reviews" id="bewertungen">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Das sagen unsere Kundinnen</h2>
+      <p>4.9 von 5 Sternen &mdash; 20 Bewertungen auf Google, keine einzige negativ.</p>
+      <span class="line"></span>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <p class="review-text">Seit Jahren gehe ich nur zu Eva. Sie ist unglaublich professionell, nimmt sich immer Zeit und die Ergebnisse sind jedes Mal perfekt. Man merkt die 16 Jahre Erfahrung in jedem Detail!</p>
+        <div class="review-author">
+          <div class="review-avatar">S</div>
+          <div>
+            <div class="review-name">Sabine</div>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in">
+        <p class="review-text">Ich f&uuml;hle mich hier richtig sicher &mdash; die Hygiene ist auf Klinikniveau! Autoklav, Einwegfeilen, UV-Luftreiniger&hellip; das habe ich so noch in keinem Nagelstudio gesehen.</p>
+        <div class="review-author">
+          <div class="review-avatar">M</div>
+          <div>
+            <div class="review-name">Melanie</div>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in">
+        <p class="review-text">Meine Shellac-Manik&uuml;re h&auml;lt immer mindestens 3 Wochen! Eva verwendet nur hochwertige Produkte und geht auf jeden Wunsch ein. Bestes Preis-Leistungs-Verh&auml;ltnis in Bochum.</p>
+        <div class="review-author">
+          <div class="review-avatar">L</div>
+          <div>
+            <div class="review-name">Laura</div>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in">
+        <p class="review-text">Eva ist einfach die Beste! Ich wurde von einer Freundin empfohlen und bin seit dem ersten Termin Stammkundin. Die Acrylmodellage ist wundersch&ouml;n und h&auml;lt ewig.</p>
+        <div class="review-author">
+          <div class="review-avatar">N</div>
+          <div>
+            <div class="review-name">Nina</div>
+            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ÜBER MICH -->
+<section class="about" id="ueber">
+  <div class="container">
+    <div class="about-content fade-in">
+      <h2>&Uuml;ber Eva Oppenh&auml;user</h2>
+      <span class="gold-line"></span>
+      <p>Mein Name ist <strong>Eva Oppenh&auml;user</strong> und Nageldesign ist nicht nur mein Beruf &mdash; es ist meine Leidenschaft. Seit &uuml;ber <strong>16&nbsp;Jahren</strong> arbeite ich als selbstst&auml;ndige Kosmetikerin und Nail-Designerin in Bochum.</p>
+      <p>In meinem Studio in der <strong>Physiotherapie Get-Back</strong> in Huttrop erwartet Sie eine ruhige, pers&ouml;nliche Atmosph&auml;re &mdash; kein Massengesch&auml;ft, sondern individuelle Betreuung f&uuml;r jede einzelne Kundin.</p>
+      <p>Ich arbeite ausschlie&szlig;lich mit <strong>deutschen Markenprodukten</strong> und setze auf <strong>medizinische Hygienestandards</strong>: Autoklav-Sterilisation, UV-C-Luftreinigung und Einwegmaterialien. Denn Ihre Gesundheit steht f&uuml;r mich an erster Stelle.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PREISE -->
+<section class="prices" id="preise">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Preise</h2>
+      <p>Transparente Preise &mdash; faire Konditionen.</p>
+      <span class="line"></span>
+    </div>
+    <div class="price-box fade-in">
+      <h3>Preisliste per WhatsApp erhalten</h3>
+      <p>Schreiben Sie mir einfach eine kurze Nachricht und ich sende Ihnen die aktuelle Preisliste direkt auf Ihr Handy.</p>
+      <a href="https://wa.me/491797584027?text=Hallo%20Eva%2C%20k%C3%B6nnten%20Sie%20mir%20bitte%20die%20aktuelle%20Preisliste%20zusenden%3F" class="btn btn-primary" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Preisliste anfordern
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TERMIN BUCHEN -->
+<section class="booking" id="termin">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Termin buchen</h2>
+      <p>Einfach und bequem &mdash; online oder per WhatsApp.</p>
+      <span class="line"></span>
+    </div>
+    <div class="booking-box fade-in">
+      <h3>Online-Buchung kommt bald!</h3>
+      <p>Wir arbeiten an einer Online-Buchungsfunktion, damit Sie rund um die Uhr Termine buchen k&ouml;nnen.</p>
+      <span class="coming">Demnächst über Fresha verfügbar</span>
+      <br>
+      <p>Bis dahin erreichen Sie mich jederzeit per WhatsApp:</p>
+      <br>
+      <a href="https://wa.me/491797584027?text=Hallo%20Eva%2C%20ich%20m%C3%B6chte%20gerne%20einen%20Termin%20vereinbaren." class="btn btn-primary" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Jetzt Termin anfragen
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section class="contact" id="kontakt">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Kontakt & Anfahrt</h2>
+      <p>Wir freuen uns auf Ihren Besuch!</p>
+      <span class="line"></span>
+    </div>
+    <div class="contact-grid fade-in">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">&#128205;</div>
+          <div>
+            <h4>Adresse</h4>
+            <p>Jung-Stilling-Stra&szlig;e 63<br>44867 Bochum (Huttrop)<br><em>Im Haus der Physiotherapie Get-Back</em></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">&#128222;</div>
+          <div>
+            <h4>Telefon</h4>
+            <p><a href="tel:+491797584027">+49 179 7584027</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">&#128172;</div>
+          <div>
+            <h4>WhatsApp</h4>
+            <p><a href="https://wa.me/491797584027" target="_blank" rel="noopener">Nachricht senden</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">&#128337;</div>
+          <div>
+            <h4>&Ouml;ffnungszeiten</h4>
+            <table class="hours-table">
+              <tr><td>Montag &ndash; Freitag</td><td>09:00 &ndash; 18:30 Uhr</td></tr>
+              <tr><td>Samstag &ndash; Sonntag</td><td>Geschlossen</td></tr>
+            </table>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">&#127760;</div>
+          <div>
+            <h4>Facebook</h4>
+            <p><a href="https://www.facebook.com/NageldesignKosmetik" target="_blank" rel="noopener">facebook.com/NageldesignKosmetik</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2486.5!2d7.2162!3d51.4818!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sJung-Stilling-Stra%C3%9Fe+63%2C+44867+Bochum!5e0!3m2!1sde!2sde!4v1700000000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Beauty &amp; Nails Eva - Standort"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2024 Beauty & Nails Eva Oppenh&auml;user &mdash; Alle Rechte vorbehalten. | <a href="https://www.facebook.com/NageldesignKosmetik" target="_blank" rel="noopener">Facebook</a></p>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/491797584027?text=Hallo%20Eva%2C%20ich%20habe%20eine%20Frage." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// Navbar scroll effect
+const nav = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// Close mobile nav on link click
+function closeNav() {
+  document.querySelector('.nav-links').classList.remove('open');
+}
+
+// Scroll-triggered fade-in animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
